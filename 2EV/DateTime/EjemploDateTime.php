@@ -5,15 +5,15 @@
     echo $nuevaFecha -> format("Y-m-d H:i:s").PHP_EOL;
 
     $fechaSistema=new DateTime ();   
-    echo $fechaSistema -> format("Y-m-d H:i:s");
+    echo "<br>".$fechaSistema -> format("Y-m-d H:i:s");
 
     $fechaEjemplo1= new DateTime("2011-01-25");
     $fechaEjemplo1->add(new DateInterval("P10D"));
-    echo "\n".$fechaEjemplo1->format("Y-m-d");
+    echo "<br>".$fechaEjemplo1->format("Y-m-d");
     $fechaEjemplo2= new DateTime("2010-01-25");
 
     $intervalo=$fechaEjemplo1->diff($fechaEjemplo2);
-    echo "\n". $intervalo->format('%R%a');
+    echo "<br>". $intervalo->format('%R%a');
 
 
     $zona = new DateTimeZone("Pacific/Auckland");
