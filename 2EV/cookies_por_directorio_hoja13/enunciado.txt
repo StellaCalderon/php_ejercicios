@@ -1,0 +1,20 @@
+DWES HOJA 13
+1
+PRÁCTICA 13: COOKIES POR DIRECTORIOS
+1. Construir una aplicación que permita crear cookies y listarlas, en diferentes directorios del servidor, eligiendo el directorio desde el que se crean o listan.
+La aplicación debe incluir como mínimo tres ficheros:
+índice.html
+o Formulario donde se recogen el nombre y contenido de la cookie a crear así como el directorio al que va dirigida.
+o Además incluirá la posibilidad de crear cookies sin especificar nombre y contenido, eligiendo únicamente el directorio al que va dirigida.
+o Además debe incluir un menú que permita visualizar las cookies creadas en cada nivel o directorio.
+creaCookieNivel.php
+o Script que crea la cookie en función de los parámetros que recibe del formulario que lo ejecuta (nombre, contenido y ruta para la cookie).
+o Script para crear una cookie sin especificar la ruta donde se recoge dicha cookie, ejecutándose en el propio directorio al que va dirigida dicha cookie.
+DWES HOJA 13
+2
+listaCookies.php
+o Script que dibuja una tabla mostrando las cookies que se reciben en un
+directorio determinado, accediendo al array $_COOKIE.
+o Incluye enlace para volver al formulario inicial
+o Incluye enlace para crear una cookie directamente en el directorio actual.
+Por lo tanto, la práctica requiere la creación previa del siguiente árbol de directorios:
