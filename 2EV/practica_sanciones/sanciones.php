@@ -1,11 +1,12 @@
 <?php 
+
    const FICHERO_ALUMNOS = "Alumnos.txt";
    const FICHERO_SANCIONES = "AlumnosSancionados.txt";
 
    function obtenerAlumnos(){
     $alumnos= array();
     $fichero = fopen(FICHERO_ALUMNOS, "r");
-    if(!fichero){
+    if(!$fichero){
         echo "Error al abrir el fichero de alumnos";
         return $alumnos;
     }
@@ -16,7 +17,7 @@
             $alumno = explode(",", $linea);
             $alumnos[] = array(
                 "nombre" => $alumno[0],
-                "apellidos" => $alumno[1]);
+                "curso" => $alumno[1]);
         }
     }
     fclose($fichero);
@@ -26,7 +27,7 @@
    function obtenerSanciones(){
     $sanciones= array();
     $fichero = fopen(FICHERO_SANCIONES, "r");
-    if(!fichero){
+    if(!$fichero){
         echo "Error al abrir el fichero de sanciones";
         return $sanciones;
     }

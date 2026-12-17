@@ -1,3 +1,10 @@
+<?php
+session_start();
+if (isset($_SESSION['autenticado']) && $_SESSION['autenticado'] === true) {
+    header("Location: sanciona.php");
+    exit();
+}
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -8,7 +15,7 @@
 </head>
 <body>
     <h1>Login</h1>
-    <form action="Sanciona.php" method="post">
+    <form action="autentica.php" method="post">
         <label for="usuario">Usuario:</label>
         <input type="text" id="usuario" name="usuario" required>
         <br><br>
